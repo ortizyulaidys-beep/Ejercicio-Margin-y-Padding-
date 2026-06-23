@@ -1,0 +1,12 @@
+.caja-padding {
+    background-color: rgb(173, 207, 230);
+    padding: 60px;
+    border: 20px solid rgb(0, 119, 255); 
+}
+
+.caja-margin {
+    background-color: rgb(127, 182, 255);
+    margin: 10px;
+    border: 2px solid rgb(248, 253, 255);
+
+}
